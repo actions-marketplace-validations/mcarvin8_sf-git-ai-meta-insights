@@ -1,5 +1,38 @@
 # Changelog
 
+## [5.8.0](https://github.com/mcarvin8/sf-git-ai-meta-insights/compare/v5.7.0...v5.8.0) (2026-11-16)
+
+
+### Features
+
+* **deps:** bump all deps including smart-diff 6.9.0 ([#79](https://github.com/mcarvin8/sf-git-ai-meta-insights/issues/79)) ([351ef7f](https://github.com/mcarvin8/sf-git-ai-meta-insights/commit/351ef7f6130796d262a05830933a1659b9f63e66))
+
+## [5.7.0](https://github.com/mcarvin8/sf-git-ai-meta-insights/compare/v5.6.0...v5.7.0) (2026-11-02)
+
+
+### Features
+
+* **deps:** bump all deps including smart-diff ([#77](https://github.com/mcarvin8/sf-git-ai-meta-insights/issues/77)) ([9dd546e](https://github.com/mcarvin8/sf-git-ai-meta-insights/commit/9dd546ef9eafc52fbce5e7679aa3453eb9ae730f))
+
+## [5.6.0](https://github.com/mcarvin8/sf-git-ai-meta-insights/compare/v5.5.0...v5.6.0) (2026-10-18)
+
+
+### Features
+
+* render Salesforce release notes with puppeteer-core ([#73](https://github.com/mcarvin8/sf-git-ai-meta-insights/issues/73)) ([d7b4b8c](https://github.com/mcarvin8/sf-git-ai-meta-insights/commit/d7b4b8cc545eb149e88b31ac52205e683808a63f))
+
+## [5.5.0](https://github.com/mcarvin8/sf-git-ai-meta-insights/compare/v5.4.0...v5.5.0) (2026-10-17)
+
+
+### Features
+
+* add reference documentation context via Parallel Search MCP ([#70](https://github.com/mcarvin8/sf-git-ai-meta-insights/issues/70)) ([32c6390](https://github.com/mcarvin8/sf-git-ai-meta-insights/commit/32c6390e836ef68d8d405ffebbd9b1bac4c18a80))
+
+
+### Bug Fixes
+
+* **action:** remove @salesforce/core from everything the Action bundles ([#72](https://github.com/mcarvin8/sf-git-ai-meta-insights/issues/72)) ([7c199f4](https://github.com/mcarvin8/sf-git-ai-meta-insights/commit/7c199f4139b3db27b6f6c86755a745a47c32781d))
+
 ## [5.4.0](https://github.com/mcarvin8/sf-git-ai-meta-insights/compare/v5.3.0...v5.4.0) (2026-09-11)
 
 
